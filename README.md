@@ -2,7 +2,7 @@
 
 Modern responsive restaurant website template for restaurants, cafes, hotels, and food businesses.
 
-![Restaurant Template](desktop.jpg)
+![Restaurant Template](screenshots/desktop.png)
 
 ## Live Demo
 https://pixelswide-restaurants-pro.netlify.app

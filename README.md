@@ -1,44 +1,88 @@
-# 🍽️ Restaurant Pro - Premium Restaurant Website Template
+# Restaurant Website Template - HTML + React Vite
 
-Premium, modern and fully responsive restaurant website template built with HTML, CSS, JavaScript & Tailwind CSS.
+Modern responsive restaurant website template for restaurants, cafes, hotels, and food businesses.
 
-**Live Demo:** https://pixelswide-restaurants-pro.netlify.app
-**Buy Full Version:** https://pixelswide.gumroad.com
-**Author:** PixelsWide
+![Restaurant Template](desktop.jpg)
 
-## ✨ Features
-- Modern Hero + Menu Section
-- Online Reservation / Booking Form
-- About, Gallery & Testimonials
-- Fully Responsive - Mobile, Tablet, Desktop
-- Clean Code - Easy to Customize
-- Fast Loading - SEO Friendly
-- Tailwind CSS + Custom CSS
+## Live Demo
+https://restaurant-pro-html.vercel.app/
 
-## 📁 What's Included
-- index.html
-- style.css / Tailwind CSS
-- script.js
-- Images (food, restaurant)
-- Documentation + README
+## Free Version (This Repo)
+- Homepage only
+- HTML, CSS, JavaScript
+- Responsive mobile, tablet, desktop
+- Hero section, menu preview, testimonials
 
-## 🚀 How to Use
-1. Download the ZIP
-2. Unzip the folder
-3. Open `index.html` in your browser
-4. Edit menu, prices, images in `index.html`
-5. Upload to Netlify / hosting
+## Pro Version (Gumroad)
+- 8 pages: Home, About, Menu, Gallery, Reservations, Blog, Contact, Food Details
+- HTML CSS JS version included
+- React + Vite version included
+- Full source code
+- Documentation included
+- Easy to customize text, images, colors
 
-## 🎨 Customize
-- Change colors in `style.css`
-- Change menu items in `index.html`
-- Change images in `/images` folder
+**Buy Pro Version:** https://pixelswide.gumroad.com/l/Restaurantpro
 
-## 📄 License
-For 1 website / 1 client. For extended license, contact PixelsWide.
+## Features
+- Fully responsive design
+- Modern restaurant UI
+- Menu and food showcase sections
+- Gallery section
+- Reservation page
+- Blog page
+- Contact page
+- Clean and organized code
+- Fast loading
+- SEO friendly structure
 
-## 📩 Support
-Need help? Message PixelsWide on Gumroad or GitHub.
+## Pages Included in Pro
+1. Home
+2. About
+3. Menu
+4. Gallery
+5. Reservations
+6. Blog
+7. Contact
+8. Food Details
+
+## Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Vite
+
+## How To Use Free Version
+1. Click Code button and download ZIP
+2. Extract ZIP file
+3. Open index.html in browser
+4. Edit text and images in index.html
+5. Edit colors and styles in CSS file
+
+## How To Use React Version (Pro Only)
+1. Extract Pro ZIP from Gumroad
+2. Open React Vite folder
+3. Run: npm install
+4. Run: npm run dev
+5. Open localhost link in browser
+
+## Perfect For
+- Restaurants
+- Cafes
+- Hotels
+- Fast food businesses
+- Food bloggers
+- Web developers
+- Freelancers building client websites
+
+## License
+Free version: Personal and learning use only.
+Pro version: Use for 1 website or 1 client project.
+You cannot resell or redistribute this template.
+
+## Support
+For support or customization, contact via Gumroad product page.
 
 ---
-Made with ❤️ by PixelsWide - Premium Website Templates
+
+Made by PixelsWide

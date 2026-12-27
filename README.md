@@ -5,7 +5,7 @@ Modern responsive restaurant website template for restaurants, cafes, hotels, an
 ![Restaurant Template](desktop.jpg)
 
 ## Live Demo
-https://restaurant-pro-html.vercel.app/
+https://pixelswide-restaurants-pro.netlify.app
 
 ## Free Version (This Repo)
 - Homepage only
